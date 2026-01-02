@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mynexthire – IT Workforce Platform</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/gridjs/dist/theme/mermaid.min.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+        <div class="container">
+
+            <div class="d-flex align-items-center">
+
+                <a class="navbar-brand fw-bold me-4" href="#">
+                    <img src="images/logo.png" alt="Logo" height="60">
+                </a>
+
+                <ul class="navbar-nav d-none d-lg-flex gap-3">
+                    <li class="nav-item"><a class="nav-link" href="#">CUSTOMERS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">HUMANS OF HIRING</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">RESUME PARSER</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">ABOUT US</a></li>
+                </ul>
+
+            </div>
+
+            <div class="ms-auto">
+                <a href="#" class="btn btn-primary px-4">Request Demo</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section py-5">
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <h1 class="fw-bold display-5">
+                        Build Your IT Workforce <span class="text-primary">Without</span> Bottlenecks.
+                    </h1>
+
+                    <p class="text-muted mt-3">
+                        AI-first recruiting for IT services. Source, screen, and onboard thousands of tech specialists,
+                        manage vendor pipelines, and automate compliance.
+                    </p>
+
+                    <a href="#" class="btn btn-primary mt-3 px-4">
+                        See it in Action
+                    </a>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <img src="images/heroimage.png" class="img-fluid rounded-4 shadow" alt="Hero Illustration">
+                </div>
+
+            </div>
+
+            <div class="row mt-5">
+                <img src="images/companies.png" alt="">
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= FEATURES SECTION ================= -->
+    <section class="py-5 bg-light">
+        <div class="container text-center mb-5 py-5">
+            <h2 class="fw-bolder fs-1">
+                Unlock Seamless <span class="text-primary fst-italic">IT Growth</span>
+            </h2>
+            <p class="text-muted mt-2 fw-bold fs-6 w-50 m-auto">
+                Form skills shortage to time-consuming processes, MyNextHire's AI-first ATS removes friction, helping
+                you build tech teams at the speed your project demand.
+            </p>
+        </div>
+
+        <div class="container">
+            <div class="row g-5 align-items-center mb-5">
+                <div class="col-lg-6">
+                    <h5 class="text-primary fw-semibold">FIND THE RIGHT FIT, INSTANTLY EVEN AT SCALE</h5>
+                    <h3 class="fw-bold fs-2">Smart Match AI for Tech Roles</h3>
+                    <p class="text-muted fw-bold">
+                        Analyse thousands of tech resumes and certifications in seconds. Our AI ranks candidates by
+                        skills, experience, and project fit-ensuring you never miss top talent for critical client
+                        delivery.
+                    </p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="images/second.png" class="img-fluid rounded-4 shadow">
+                </div>
+            </div>
+
+            <div class="row g-5 align-items-center flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <h5 class="text-primary fw-semibold">NO MORE VENDOR CHAOS</h5>
+                    <h3 class="fw-bold fs-2">Vendor Management Automation</h3>
+                    <p class="text-muted fw-bold">
+                        Centralise all you staffing vendors, automate resume submissions, and trach vendor performance
+                        in real time-so you fill roles faster and keep every partner accountable.
+                    </p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="images/third.png" class="img-fluid rounded-4 shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BLOG SECTION ================= -->
+    <section class="py-5" style="background-color: #e6f0fd;">
+        <div class="container">
+            <h3 class="fw-bold text-center mb-4 fs-1">
+                <span class="text-primary">Mynexthire’s</span> Featured Blog Posts.
+            </h3>
+
+            <div class="row justify-content-center">
+
+                <div id="carouselExampleIndicators" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="card border-0 shadow rounded-4">
+                                <div class="row g-0 align-items-center">
+                                    <div class="col-md-5">
+                                        <img src="images/fourth.png" class="img-fluid rounded-start-4">
+                                    </div>
+                                    <div class="col-md-7">
+                                        <div class="card-body">
+                                            <small class="text-muted">March 26, 2025</small>
+                                            <h5 class="card-title mt-2 fw-bold fs-1">
+                                                How an Effective ATS Enhances Hiring Manager Efficiency
+                                            </h5>
+                                            <a href="#" class="text-primary fw-semibold text-decoration-none">
+                                                READ NOW
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="card border-0 shadow rounded-4">
+                                <div class="row g-0 align-items-center">
+                                    <div class="col-md-5">
+                                        <img src="images/fourth.png" class="img-fluid rounded-start-4">
+                                    </div>
+                                    <div class="col-md-7">
+                                        <div class="card-body">
+                                            <small class="text-muted">March 26, 2025</small>
+                                            <h5 class="card-title mt-2 fw-bold fs-1">
+                                                How an Effective ATS Enhances Hiring Manager Efficiency
+                                            </h5>
+                                            <a href="#" class="text-primary fw-semibold text-decoration-none">
+                                                READ NOW
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="card border-0 shadow rounded-4">
+                                <div class="row g-0 align-items-center">
+                                    <div class="col-md-5">
+                                        <img src="images/fourth.png" class="img-fluid rounded-start-4">
+                                    </div>
+                                    <div class="col-md-7">
+                                        <div class="card-body">
+                                            <small class="text-muted">March 26, 2025</small>
+                                            <h5 class="card-title mt-2 fw-bold fs-1">
+                                                How an Effective ATS Enhances Hiring Manager Efficiency
+                                            </h5>
+                                            <a href="#" class="text-primary fw-semibold text-decoration-none">
+                                                READ NOW
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Table -->
+    <section class="py-4 bg-light container">
+        <div class="container-fluid px-4">
+            <div id="atsTable"></div>
+        </div>
+    </section>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/gridjs/dist/gridjs.umd.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

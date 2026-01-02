@@ -1,0 +1,39 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.hero-section {
+  background: #e6f0fd;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.card img {
+  object-fit: cover;
+}
+
+.avatar-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #eef2f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
+}
+
+.gridjs-container {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.gridjs-th,
+.gridjs-td {
+  white-space: nowrap;
+}
